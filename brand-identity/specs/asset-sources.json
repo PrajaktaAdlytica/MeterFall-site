@@ -1,0 +1,42 @@
+{
+  "logo": {
+    "source": "User-selected ChatGPT Image 8 Oct 2026, 17_38_48.png",
+    "approval": "Folio Monogram selected by user",
+    "process": "Cubic Bezier paths traced from the selected raster artwork using Potrace; custom lettering retained; palette applied in SVG.",
+    "limits": "Raster-derived silhouette; master paths can receive manual curve cleanup for large-format print"
+  },
+  "fonts": {
+    "Instrument Serif": "Bundled local OFL files; display replaces the earlier proposed but unbundled Source Serif 4",
+    "Inter": "Bundled local OFL files; UI and body",
+    "IBM Plex Mono": "Bundled local OFL files; data labels"
+  },
+  "reference": "CallTether brand document used for completeness, not identity assets",
+  "diagrams": "Original code-native SVGs for MeterFall",
+  "backgrounds": "Original code-native SVG environments",
+  "expanded_visuals": {
+    "native_svg": [
+      "evidence-map.svg",
+      "review-flow.svg",
+      "folio-illustration.svg"
+    ],
+    "backgrounds": [
+      "contour-paper",
+      "folded-peach",
+      "sage-window",
+      "butter-index",
+      "plum-orbit"
+    ],
+    "editorial_image": {
+      "file": "assets/images/editorial-folio.png",
+      "method": "Built-in image generation",
+      "prompt": "specs/editorial-image-prompt.txt",
+      "purpose": "Generated editorial brand metaphor"
+    },
+    "social_icons": {
+      "license": "CC0 / Simple Icons",
+      "linkedin": "https://github.com/simple-icons/simple-icons",
+      "crunchbase": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/crunchbase.svg",
+      "note": "Icon assets only. Company profile URLs not provided."
+    }
+  }
+}

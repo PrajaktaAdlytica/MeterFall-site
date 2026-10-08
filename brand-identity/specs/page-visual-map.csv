@@ -1,0 +1,28 @@
+page,section,title,asset,environment,interaction,data
+Home,hero,A decision with its evidence,assets/diagrams/01-home-hero.svg,paper-atlas,Select a record layer,synthetic / concept preview
+Home,problem,The missing join,assets/diagrams/02-home-problem.svg,review-desk,Reveal unmatched sources,synthetic / concept preview
+Home,suite,Five distinct responsibilities,assets/diagrams/03-home-suite.svg,trace-field,Select a module,synthetic / concept preview
+Home,review,Engineering meets finance,assets/diagrams/04-home-review.svg,outcome-garden,Select a perspective,synthetic / concept preview
+Home,evidence,Keep unknowns visible,assets/diagrams/05-home-evidence.svg,evidence-night,Reveal unmatched remainder,synthetic / concept preview
+Platform,shared record,One record across the suite,assets/diagrams/06-platform-shared-record.svg,paper-atlas,Highlight one responsibility,synthetic / concept preview
+Action Desk,attribution,Follow one task,assets/diagrams/07-action-desk-attribution.svg,trace-field,Expand a retry inside its attempt,synthetic / concept preview
+Action Desk,sources,Know what is observed,assets/diagrams/08-action-desk-sources.svg,clear-workspace,Highlight attribution scope,synthetic / concept preview
+Action Review,cap,A cap with a visible stop,assets/diagrams/09-action-review-cap.svg,review-desk,Change the simulated cap,synthetic / concept preview
+Action Review,method,Review before proposing a policy,assets/diagrams/10-action-review-method.svg,paper-atlas,Manual stepper,synthetic / concept preview
+Action Proof,rubric,Cheaper still needs to pass,assets/diagrams/11-action-proof-rubric.svg,outcome-garden,Select a candidate,synthetic / concept preview
+Action Proof,tradeoff,A measurable policy choice,assets/diagrams/12-action-proof-tradeoff.svg,clear-workspace,Inspect a discrete candidate,synthetic / concept preview
+Action Signal,shadow,Compare without hiding the baseline,assets/diagrams/13-action-signal-shadow.svg,evidence-night,Synchronize two fixture lanes,synthetic / concept preview
+Action Signal,evaluation,Make the evaluation explicit,assets/diagrams/14-action-signal-evaluation.svg,trace-field,Select a criterion,synthetic / concept preview
+Action Report,allocation,Trace meets invoice,assets/diagrams/15-action-report-allocation.svg,decision-folio,Filter matched / unresolved,synthetic / concept preview
+Action Report,receipt,An export with context,assets/diagrams/16-action-report-receipt.svg,paper-atlas,Reveal evidence notes,synthetic / concept preview
+Problem,current workflow,Fragmented cost evidence,assets/diagrams/17-problem-current-workflow.svg,review-desk,Connect only known relationships,synthetic / concept preview
+Solutions,joint review,"Two roles, one review",assets/diagrams/18-solutions-joint-review.svg,outcome-garden,Switch finance / platform viewpoint,synthetic / concept preview
+Results,methodology,Evidence before claims,assets/diagrams/19-results-methodology.svg,clear-workspace,Inspect evaluation criteria,synthetic / concept preview
+Pricing,engagement,Agree the research scope,assets/diagrams/20-pricing-engagement.svg,decision-folio,Select engagement step,synthetic / concept preview
+Request demo,intake,Reconcile two agent workflows,assets/diagrams/21-request-demo-intake.svg,review-desk,Validate fields locally,synthetic / concept preview
+Trust,boundary,Visible coverage boundaries,assets/diagrams/22-trust-boundary.svg,outcome-garden,Reveal observed / unobserved scope,synthetic / concept preview
+Company,principle,Accountability in the record,assets/diagrams/23-company-principle.svg,paper-atlas,Select a principle,synthetic / concept preview
+Resources,learning,Read the decision workflow,assets/diagrams/24-resources-learning.svg,trace-field,Choose a chapter,synthetic / concept preview
+Contact,context,Bring a reconciliation question,assets/diagrams/25-contact-context.svg,clear-workspace,Local form validation,synthetic / concept preview
+Sign in,access,A deliberate workspace entry,assets/diagrams/26-sign-in-access.svg,paper-atlas,Prototype access status,synthetic / concept preview
+Legal,reading,Readable policy context,assets/diagrams/27-legal-reading.svg,clear-workspace,Native contents navigation,synthetic / concept preview

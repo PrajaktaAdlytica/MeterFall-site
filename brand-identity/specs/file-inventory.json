@@ -1,0 +1,570 @@
+[
+  {
+    "path": "assets/backgrounds/butter-index.svg",
+    "bytes": 742
+  },
+  {
+    "path": "assets/backgrounds/clear-workspace.svg",
+    "bytes": 298
+  },
+  {
+    "path": "assets/backgrounds/contour-paper.svg",
+    "bytes": 622
+  },
+  {
+    "path": "assets/backgrounds/decision-folio.svg",
+    "bytes": 303
+  },
+  {
+    "path": "assets/backgrounds/evidence-night.svg",
+    "bytes": 308
+  },
+  {
+    "path": "assets/backgrounds/folded-peach.svg",
+    "bytes": 247
+  },
+  {
+    "path": "assets/backgrounds/outcome-garden.svg",
+    "bytes": 343
+  },
+  {
+    "path": "assets/backgrounds/paper-atlas.svg",
+    "bytes": 296
+  },
+  {
+    "path": "assets/backgrounds/plum-orbit.svg",
+    "bytes": 353
+  },
+  {
+    "path": "assets/backgrounds/review-desk.svg",
+    "bytes": 298
+  },
+  {
+    "path": "assets/backgrounds/sage-window.svg",
+    "bytes": 255
+  },
+  {
+    "path": "assets/backgrounds/trace-field.svg",
+    "bytes": 492
+  },
+  {
+    "path": "assets/diagrams/01-home-hero.svg",
+    "bytes": 1293
+  },
+  {
+    "path": "assets/diagrams/02-home-problem.svg",
+    "bytes": 1480
+  },
+  {
+    "path": "assets/diagrams/03-home-suite.svg",
+    "bytes": 2442
+  },
+  {
+    "path": "assets/diagrams/04-home-review.svg",
+    "bytes": 1473
+  },
+  {
+    "path": "assets/diagrams/05-home-evidence.svg",
+    "bytes": 1537
+  },
+  {
+    "path": "assets/diagrams/06-platform-shared-record.svg",
+    "bytes": 2439
+  },
+  {
+    "path": "assets/diagrams/07-action-desk-attribution.svg",
+    "bytes": 1891
+  },
+  {
+    "path": "assets/diagrams/08-action-desk-sources.svg",
+    "bytes": 1337
+  },
+  {
+    "path": "assets/diagrams/09-action-review-cap.svg",
+    "bytes": 2085
+  },
+  {
+    "path": "assets/diagrams/10-action-review-method.svg",
+    "bytes": 1074
+  },
+  {
+    "path": "assets/diagrams/11-action-proof-rubric.svg",
+    "bytes": 2071
+  },
+  {
+    "path": "assets/diagrams/12-action-proof-tradeoff.svg",
+    "bytes": 1229
+  },
+  {
+    "path": "assets/diagrams/13-action-signal-shadow.svg",
+    "bytes": 2116
+  },
+  {
+    "path": "assets/diagrams/14-action-signal-evaluation.svg",
+    "bytes": 1954
+  },
+  {
+    "path": "assets/diagrams/15-action-report-allocation.svg",
+    "bytes": 1535
+  },
+  {
+    "path": "assets/diagrams/16-action-report-receipt.svg",
+    "bytes": 1287
+  },
+  {
+    "path": "assets/diagrams/17-problem-current-workflow.svg",
+    "bytes": 1488
+  },
+  {
+    "path": "assets/diagrams/18-solutions-joint-review.svg",
+    "bytes": 1469
+  },
+  {
+    "path": "assets/diagrams/19-results-methodology.svg",
+    "bytes": 1948
+  },
+  {
+    "path": "assets/diagrams/20-pricing-engagement.svg",
+    "bytes": 1066
+  },
+  {
+    "path": "assets/diagrams/21-request-demo-intake.svg",
+    "bytes": 1530
+  },
+  {
+    "path": "assets/diagrams/22-trust-boundary.svg",
+    "bytes": 1343
+  },
+  {
+    "path": "assets/diagrams/23-company-principle.svg",
+    "bytes": 1293
+  },
+  {
+    "path": "assets/diagrams/24-resources-learning.svg",
+    "bytes": 1068
+  },
+  {
+    "path": "assets/diagrams/25-contact-context.svg",
+    "bytes": 1532
+  },
+  {
+    "path": "assets/diagrams/26-sign-in-access.svg",
+    "bytes": 1344
+  },
+  {
+    "path": "assets/diagrams/27-legal-reading.svg",
+    "bytes": 828
+  },
+  {
+    "path": "assets/diagrams/evidence-map.svg",
+    "bytes": 980
+  },
+  {
+    "path": "assets/diagrams/folio-illustration.svg",
+    "bytes": 768
+  },
+  {
+    "path": "assets/diagrams/review-flow.svg",
+    "bytes": 928
+  },
+  {
+    "path": "assets/favicons/favicon.ico",
+    "bytes": 10587
+  },
+  {
+    "path": "assets/favicons/favicon.svg",
+    "bytes": 4176
+  },
+  {
+    "path": "assets/favicons/icon-128.png",
+    "bytes": 10161
+  },
+  {
+    "path": "assets/favicons/icon-16.png",
+    "bytes": 841
+  },
+  {
+    "path": "assets/favicons/icon-180.png",
+    "bytes": 14710
+  },
+  {
+    "path": "assets/favicons/icon-192.png",
+    "bytes": 15807
+  },
+  {
+    "path": "assets/favicons/icon-24.png",
+    "bytes": 1326
+  },
+  {
+    "path": "assets/favicons/icon-256.png",
+    "bytes": 21484
+  },
+  {
+    "path": "assets/favicons/icon-32.png",
+    "bytes": 1937
+  },
+  {
+    "path": "assets/favicons/icon-48.png",
+    "bytes": 3218
+  },
+  {
+    "path": "assets/favicons/icon-512.png",
+    "bytes": 15047
+  },
+  {
+    "path": "assets/favicons/icon-64.png",
+    "bytes": 4521
+  },
+  {
+    "path": "assets/favicons/maskable-512.png",
+    "bytes": 11236
+  },
+  {
+    "path": "assets/favicons/maskable.svg",
+    "bytes": 4180
+  },
+  {
+    "path": "assets/favicons/site.webmanifest",
+    "bytes": 447
+  },
+  {
+    "path": "assets/fonts/InstrumentSerif-Italic.woff2",
+    "bytes": 27992
+  },
+  {
+    "path": "assets/fonts/InstrumentSerif-Regular.woff2",
+    "bytes": 27348
+  },
+  {
+    "path": "assets/fonts/Inter-OFL.txt",
+    "bytes": 4377
+  },
+  {
+    "path": "assets/fonts/Inter.ttf",
+    "bytes": 876576
+  },
+  {
+    "path": "assets/fonts/ibmplexmono-OFL.txt",
+    "bytes": 4456
+  },
+  {
+    "path": "assets/fonts/ibmplexmono.woff2",
+    "bytes": 39228
+  },
+  {
+    "path": "assets/fonts/instrumentserif-OFL.txt",
+    "bytes": 4405
+  },
+  {
+    "path": "assets/icons/arrow.svg",
+    "bytes": 238
+  },
+  {
+    "path": "assets/icons/branch.svg",
+    "bytes": 258
+  },
+  {
+    "path": "assets/icons/budget.svg",
+    "bytes": 261
+  },
+  {
+    "path": "assets/icons/catalog.json",
+    "bytes": 371
+  },
+  {
+    "path": "assets/icons/check.svg",
+    "bytes": 232
+  },
+  {
+    "path": "assets/icons/close.svg",
+    "bytes": 237
+  },
+  {
+    "path": "assets/icons/compare.svg",
+    "bytes": 249
+  },
+  {
+    "path": "assets/icons/download.svg",
+    "bytes": 254
+  },
+  {
+    "path": "assets/icons/grid.svg",
+    "bytes": 396
+  },
+  {
+    "path": "assets/icons/info.svg",
+    "bytes": 262
+  },
+  {
+    "path": "assets/icons/layers.svg",
+    "bytes": 270
+  },
+  {
+    "path": "assets/icons/lock.svg",
+    "bytes": 289
+  },
+  {
+    "path": "assets/icons/play.svg",
+    "bytes": 231
+  },
+  {
+    "path": "assets/icons/receipt.svg",
+    "bytes": 267
+  },
+  {
+    "path": "assets/icons/replay.svg",
+    "bytes": 244
+  },
+  {
+    "path": "assets/icons/review.svg",
+    "bytes": 259
+  },
+  {
+    "path": "assets/icons/social-crunchbase.svg",
+    "bytes": 537
+  },
+  {
+    "path": "assets/icons/social-license.txt",
+    "bytes": 168
+  },
+  {
+    "path": "assets/icons/social-linkedin.svg",
+    "bytes": 610
+  },
+  {
+    "path": "assets/icons/warning.svg",
+    "bytes": 245
+  },
+  {
+    "path": "assets/images/editorial-folio.png",
+    "bytes": 2407213
+  },
+  {
+    "path": "assets/logos/identity-preview.png",
+    "bytes": 79757
+  },
+  {
+    "path": "assets/logos/identity-preview.svg",
+    "bytes": 44998
+  },
+  {
+    "path": "assets/logos/lockup-black.png",
+    "bytes": 30997
+  },
+  {
+    "path": "assets/logos/lockup-black.svg",
+    "bytes": 13453
+  },
+  {
+    "path": "assets/logos/lockup-plum.png",
+    "bytes": 40363
+  },
+  {
+    "path": "assets/logos/lockup-plum.svg",
+    "bytes": 13453
+  },
+  {
+    "path": "assets/logos/lockup-primary.png",
+    "bytes": 41092
+  },
+  {
+    "path": "assets/logos/lockup-primary.svg",
+    "bytes": 13453
+  },
+  {
+    "path": "assets/logos/lockup-reverse.png",
+    "bytes": 39694
+  },
+  {
+    "path": "assets/logos/lockup-reverse.svg",
+    "bytes": 13453
+  },
+  {
+    "path": "assets/logos/lockup-white.png",
+    "bytes": 32612
+  },
+  {
+    "path": "assets/logos/lockup-white.svg",
+    "bytes": 13453
+  },
+  {
+    "path": "assets/logos/mark-black.png",
+    "bytes": 42331
+  },
+  {
+    "path": "assets/logos/mark-black.svg",
+    "bytes": 4085
+  },
+  {
+    "path": "assets/logos/mark-plum.png",
+    "bytes": 54039
+  },
+  {
+    "path": "assets/logos/mark-plum.svg",
+    "bytes": 4085
+  },
+  {
+    "path": "assets/logos/mark-primary.png",
+    "bytes": 54975
+  },
+  {
+    "path": "assets/logos/mark-primary.svg",
+    "bytes": 4085
+  },
+  {
+    "path": "assets/logos/mark-reverse.png",
+    "bytes": 53201
+  },
+  {
+    "path": "assets/logos/mark-reverse.svg",
+    "bytes": 4085
+  },
+  {
+    "path": "assets/logos/mark-white.png",
+    "bytes": 44687
+  },
+  {
+    "path": "assets/logos/mark-white.svg",
+    "bytes": 4085
+  },
+  {
+    "path": "assets/logos/stacked-black.png",
+    "bytes": 49475
+  },
+  {
+    "path": "assets/logos/stacked-black.svg",
+    "bytes": 13495
+  },
+  {
+    "path": "assets/logos/stacked-plum.png",
+    "bytes": 63864
+  },
+  {
+    "path": "assets/logos/stacked-plum.svg",
+    "bytes": 13495
+  },
+  {
+    "path": "assets/logos/stacked-primary.png",
+    "bytes": 65103
+  },
+  {
+    "path": "assets/logos/stacked-primary.svg",
+    "bytes": 13495
+  },
+  {
+    "path": "assets/logos/stacked-reverse.png",
+    "bytes": 63177
+  },
+  {
+    "path": "assets/logos/stacked-reverse.svg",
+    "bytes": 13495
+  },
+  {
+    "path": "assets/logos/stacked-white.png",
+    "bytes": 51827
+  },
+  {
+    "path": "assets/logos/stacked-white.svg",
+    "bytes": 13495
+  },
+  {
+    "path": "assets/logos/vector-source.json",
+    "bytes": 13629
+  },
+  {
+    "path": "assets/logos/wordmark-black.png",
+    "bytes": 25306
+  },
+  {
+    "path": "assets/logos/wordmark-black.svg",
+    "bytes": 9431
+  },
+  {
+    "path": "assets/logos/wordmark-plum.png",
+    "bytes": 33347
+  },
+  {
+    "path": "assets/logos/wordmark-plum.svg",
+    "bytes": 9431
+  },
+  {
+    "path": "assets/logos/wordmark-primary.png",
+    "bytes": 33891
+  },
+  {
+    "path": "assets/logos/wordmark-primary.svg",
+    "bytes": 9431
+  },
+  {
+    "path": "assets/logos/wordmark-reverse.png",
+    "bytes": 32969
+  },
+  {
+    "path": "assets/logos/wordmark-reverse.svg",
+    "bytes": 9431
+  },
+  {
+    "path": "assets/logos/wordmark-white.png",
+    "bytes": 26740
+  },
+  {
+    "path": "assets/logos/wordmark-white.svg",
+    "bytes": 9431
+  },
+  {
+    "path": "brand.css",
+    "bytes": 23441
+  },
+  {
+    "path": "index.html",
+    "bytes": 59621
+  },
+  {
+    "path": "lab.js",
+    "bytes": 4160
+  },
+  {
+    "path": "specs/asset-sources.json",
+    "bytes": 1668
+  },
+  {
+    "path": "specs/build-summary.json",
+    "bytes": 1580
+  },
+  {
+    "path": "specs/contrast-pairs.json",
+    "bytes": 3341
+  },
+  {
+    "path": "specs/editorial-image-prompt.txt",
+    "bytes": 585
+  },
+  {
+    "path": "specs/favicon-installation.txt",
+    "bytes": 517
+  },
+  {
+    "path": "specs/interaction-treatments.json",
+    "bytes": 843
+  },
+  {
+    "path": "specs/logo-fidelity.json",
+    "bytes": 72
+  },
+  {
+    "path": "specs/page-visual-map.csv",
+    "bytes": 4223
+  },
+  {
+    "path": "tokens.css",
+    "bytes": 347
+  },
+  {
+    "path": "tokens.json",
+    "bytes": 761
+  },
+  {
+    "path": "visual-manifest.json",
+    "bytes": 7705
+  }
+]

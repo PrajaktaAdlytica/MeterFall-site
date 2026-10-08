@@ -1,0 +1,8 @@
+Copy assets/favicons into your site assets. In the HTML head:
+<link rel="icon" href="/assets/favicons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicons/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/favicons/icon-180.png">
+<link rel="manifest" href="/assets/favicons/site.webmanifest">
+<meta name="theme-color" content="#2D2335">
+
+Manifest icon paths are relative to the manifest. Add app start_url, scope and display mode only when building an installable application.

@@ -1,0 +1,96 @@
+{
+  "date": "2026-10-08",
+  "scope": "Local frontend, synthetic interactions and responsive layout",
+  "build": "TypeScript and Vite production build pass",
+  "browser": "Codex in-app Chromium browser",
+  "viewports": [
+    {
+      "width": 390,
+      "height": 844,
+      "result": "All routes checked: no horizontal overflow or broken loaded image resources"
+    },
+    {
+      "width": 820,
+      "height": 1180,
+      "result": "Homepage responsive layout: no overflow; scroll story not pinned"
+    },
+    {
+      "width": 1280,
+      "height": 680,
+      "result": "Short desktop fallback: no overflow; scroll story not pinned"
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "result": "Desktop hero, navigation, pinned story and product layouts inspected"
+    }
+  ],
+  "interaction_checks": [
+    "Products menu exposes all five product routes and closes after navigation",
+    "Three pinned story stages follow scroll progress; direct stage buttons work",
+    "Pinned story cleans up before route changes; destination content renders and main receives focus",
+    "Motion control removes animation and pinning",
+    "Task selection reveals associated source details",
+    "Budget slider changes the next-attempt result at the threshold",
+    "Economy candidate displays a failed complete-context criterion",
+    "Shadow comparison can hide and show the candidate",
+    "Invoice Unallocated filter displays only the $1.38 remainder",
+    "Evidence dialog opens and closes",
+    "CSV link downloads the five-attempt synthetic record",
+    "Cost chart Model filter displays a $0.16 subtotal and A1/A3 bars",
+    "Platform Action Report node changes the explanation and invoice demo",
+    "Inquiry empty submission is blocked by native validation",
+    "Completed synthetic inquiry enters the prepared state and states that it was not sent",
+    "Editing a prepared inquiry preserves the name, module and question",
+    "Access form password visibility toggles and local validation displays the correct status",
+    "All 23 intended routes and the unknown-route fallback render a main heading"
+  ],
+  "regressions_fixed": [
+    "Oversized pinned story now fits the tested desktop viewport",
+    "GSAP pin cleanup now runs in a layout effect before React unmount",
+    "Hero animation skips routes with no hero sheets",
+    "Mobile navigation Escape returns focus to the visible menu trigger",
+    "Cost chart axes align with the shared linear scale",
+    "Inquiry edits preserve entered details",
+    "Removed the Decision Atlas / editorial brand image caption from website content",
+    "Simplified hero folio labels and removed the figure title",
+    "Straightened suite ledger and proposed-cap diagrams",
+    "Reduced whitespace around the shared review section",
+    "Decision story stages now track reverse scroll on desktop and mobile",
+    "Evidence cards have reversible scroll-linked and hover motion"
+  ],
+  "not_connected": [
+    "Hosting/domain",
+    "Form delivery",
+    "Authentication",
+    "Live provider/product services",
+    "Company social profile destinations"
+  ],
+  "launch_dependencies": [
+    "Approved legal/company details",
+    "Production origin and SEO rendering strategy",
+    "Verified commercial offer and live product scope"
+  ],
+  "limits": "No cross-browser certification, automated accessibility score, load-test result or production backend verification is claimed.",
+  "production_smoke_test": {
+    "origin": "http://127.0.0.1:4173",
+    "result": "Production hero renders; homepage pin cleans up on product navigation; accessible evidence dialog opens and Escape returns focus; no production-origin errors or warnings captured."
+  },
+  "visual_feedback_followup": {
+    "atlas_and_editorial_image_labels_removed": true,
+    "folio_titles": "Removed the figure title; simplified the layered invoice and outcome labels.",
+    "suite_diagrams": "Ledger and cap diagrams sit level and lift subtly on pointer hover and keyboard focus.",
+    "shared_review_spacing": "Reduced section padding and aligned the review content to the top of its visual.",
+    "decision_story": "ScrollTrigger stage state follows forward and reverse scroll on desktop and mobile; stage controls remain available.",
+    "evidence_cards": "Cards reveal with reversible scroll-linked motion and lift on hover/focus.",
+    "responsive_smoke_test": "390px viewport has no horizontal overflow; story returns to stage one when scrolling back up.",
+    "production_build": "Pass",
+    "product_page_visuals_level": true,
+    "product_page_visuals_verified": "Action Desk page has no rotation at desktop or 390px mobile; shared .page-hero-visual styling applies to all product detail pages.",
+    "platform_map": "Replaced the floating ring hub with a compact shared-record card showing the MF mark, ticket ID and Task \u2192 Outcome \u2192 Invoice flow. Connected it to the five responsibility cards with a simple branching diagram.",
+    "platform_map_responsive": "Verified at 775px and 390px with no horizontal overflow; mobile stacks the record hub above the five steps.",
+    "product_process_sections": "Standardized the three-step method used across all five product pages: aligned step numbers, equal title/description tracks and same-height diagrams; at tablet/mobile widths cards stack in the same consistent order.",
+    "product_process_responsive": "Verified at 1440px desktop, 775px tablet and 390px mobile; no horizontal overflow.",
+    "final_cta": "Replaced the monitor illustration with a responsive SVG showing two workflows feeding a shared execution/outcome/invoice review. Updated headline and lilac background across all shared CTA instances. Build passed and 556px browser preview has no horizontal overflow."
+  }
+}

@@ -1,0 +1,245 @@
+[
+  {
+    "page": "Home",
+    "section": "hero",
+    "title": "A decision with its evidence",
+    "asset": "assets/diagrams/01-home-hero.svg",
+    "environment": "paper-atlas",
+    "interaction": "Select a record layer",
+    "data": "synthetic / concept preview"
+  },
+  {
+    "page": "Home",
+    "section": "problem",
+    "title": "The missing join",
+    "asset": "assets/diagrams/02-home-problem.svg",
+    "environment": "review-desk",
+    "interaction": "Reveal unmatched sources",
+    "data": "synthetic / concept preview"
+  },
+  {
+    "page": "Home",
+    "section": "suite",
+    "title": "Five distinct responsibilities",
+    "asset": "assets/diagrams/03-home-suite.svg",
+    "environment": "trace-field",
+    "interaction": "Select a module",
+    "data": "synthetic / concept preview"
+  },
+  {
+    "page": "Home",
+    "section": "review",
+    "title": "Engineering meets finance",
+    "asset": "assets/diagrams/04-home-review.svg",
+    "environment": "outcome-garden",
+    "interaction": "Select a perspective",
+    "data": "synthetic / concept preview"
+  },
+  {
+    "page": "Home",
+    "section": "evidence",
+    "title": "Keep unknowns visible",
+    "asset": "assets/diagrams/05-home-evidence.svg",
+    "environment": "evidence-night",
+    "interaction": "Reveal unmatched remainder",
+    "data": "synthetic / concept preview"
+  },
+  {
+    "page": "Platform",
+    "section": "shared record",
+    "title": "One record across the suite",
+    "asset": "assets/diagrams/06-platform-shared-record.svg",
+    "environment": "paper-atlas",
+    "interaction": "Highlight one responsibility",
+    "data": "synthetic / concept preview"
+  },
+  {
+    "page": "Action Desk",
+    "section": "attribution",
+    "title": "Follow one task",
+    "asset": "assets/diagrams/07-action-desk-attribution.svg",
+    "environment": "trace-field",
+    "interaction": "Expand a retry inside its attempt",
+    "data": "synthetic / concept preview"
+  },
+  {
+    "page": "Action Desk",
+    "section": "sources",
+    "title": "Know what is observed",
+    "asset": "assets/diagrams/08-action-desk-sources.svg",
+    "environment": "clear-workspace",
+    "interaction": "Highlight attribution scope",
+    "data": "synthetic / concept preview"
+  },
+  {
+    "page": "Action Review",
+    "section": "cap",
+    "title": "A cap with a visible stop",
+    "asset": "assets/diagrams/09-action-review-cap.svg",
+    "environment": "review-desk",
+    "interaction": "Change the simulated cap",
+    "data": "synthetic / concept preview"
+  },
+  {
+    "page": "Action Review",
+    "section": "method",
+    "title": "Review before proposing a policy",
+    "asset": "assets/diagrams/10-action-review-method.svg",
+    "environment": "paper-atlas",
+    "interaction": "Manual stepper",
+    "data": "synthetic / concept preview"
+  },
+  {
+    "page": "Action Proof",
+    "section": "rubric",
+    "title": "Cheaper still needs to pass",
+    "asset": "assets/diagrams/11-action-proof-rubric.svg",
+    "environment": "outcome-garden",
+    "interaction": "Select a candidate",
+    "data": "synthetic / concept preview"
+  },
+  {
+    "page": "Action Proof",
+    "section": "tradeoff",
+    "title": "A measurable policy choice",
+    "asset": "assets/diagrams/12-action-proof-tradeoff.svg",
+    "environment": "clear-workspace",
+    "interaction": "Inspect a discrete candidate",
+    "data": "synthetic / concept preview"
+  },
+  {
+    "page": "Action Signal",
+    "section": "shadow",
+    "title": "Compare without hiding the baseline",
+    "asset": "assets/diagrams/13-action-signal-shadow.svg",
+    "environment": "evidence-night",
+    "interaction": "Synchronize two fixture lanes",
+    "data": "synthetic / concept preview"
+  },
+  {
+    "page": "Action Signal",
+    "section": "evaluation",
+    "title": "Make the evaluation explicit",
+    "asset": "assets/diagrams/14-action-signal-evaluation.svg",
+    "environment": "trace-field",
+    "interaction": "Select a criterion",
+    "data": "synthetic / concept preview"
+  },
+  {
+    "page": "Action Report",
+    "section": "allocation",
+    "title": "Trace meets invoice",
+    "asset": "assets/diagrams/15-action-report-allocation.svg",
+    "environment": "decision-folio",
+    "interaction": "Filter matched / unresolved",
+    "data": "synthetic / concept preview"
+  },
+  {
+    "page": "Action Report",
+    "section": "receipt",
+    "title": "An export with context",
+    "asset": "assets/diagrams/16-action-report-receipt.svg",
+    "environment": "paper-atlas",
+    "interaction": "Reveal evidence notes",
+    "data": "synthetic / concept preview"
+  },
+  {
+    "page": "Problem",
+    "section": "current workflow",
+    "title": "Fragmented cost evidence",
+    "asset": "assets/diagrams/17-problem-current-workflow.svg",
+    "environment": "review-desk",
+    "interaction": "Connect only known relationships",
+    "data": "synthetic / concept preview"
+  },
+  {
+    "page": "Solutions",
+    "section": "joint review",
+    "title": "Two roles, one review",
+    "asset": "assets/diagrams/18-solutions-joint-review.svg",
+    "environment": "outcome-garden",
+    "interaction": "Switch finance / platform viewpoint",
+    "data": "synthetic / concept preview"
+  },
+  {
+    "page": "Results",
+    "section": "methodology",
+    "title": "Evidence before claims",
+    "asset": "assets/diagrams/19-results-methodology.svg",
+    "environment": "clear-workspace",
+    "interaction": "Inspect evaluation criteria",
+    "data": "synthetic / concept preview"
+  },
+  {
+    "page": "Pricing",
+    "section": "engagement",
+    "title": "Agree the research scope",
+    "asset": "assets/diagrams/20-pricing-engagement.svg",
+    "environment": "decision-folio",
+    "interaction": "Select engagement step",
+    "data": "synthetic / concept preview"
+  },
+  {
+    "page": "Request demo",
+    "section": "intake",
+    "title": "Reconcile two agent workflows",
+    "asset": "assets/diagrams/21-request-demo-intake.svg",
+    "environment": "review-desk",
+    "interaction": "Validate fields locally",
+    "data": "synthetic / concept preview"
+  },
+  {
+    "page": "Trust",
+    "section": "boundary",
+    "title": "Visible coverage boundaries",
+    "asset": "assets/diagrams/22-trust-boundary.svg",
+    "environment": "outcome-garden",
+    "interaction": "Reveal observed / unobserved scope",
+    "data": "synthetic / concept preview"
+  },
+  {
+    "page": "Company",
+    "section": "principle",
+    "title": "Accountability in the record",
+    "asset": "assets/diagrams/23-company-principle.svg",
+    "environment": "paper-atlas",
+    "interaction": "Select a principle",
+    "data": "synthetic / concept preview"
+  },
+  {
+    "page": "Resources",
+    "section": "learning",
+    "title": "Read the decision workflow",
+    "asset": "assets/diagrams/24-resources-learning.svg",
+    "environment": "trace-field",
+    "interaction": "Choose a chapter",
+    "data": "synthetic / concept preview"
+  },
+  {
+    "page": "Contact",
+    "section": "context",
+    "title": "Bring a reconciliation question",
+    "asset": "assets/diagrams/25-contact-context.svg",
+    "environment": "clear-workspace",
+    "interaction": "Local form validation",
+    "data": "synthetic / concept preview"
+  },
+  {
+    "page": "Sign in",
+    "section": "access",
+    "title": "A deliberate workspace entry",
+    "asset": "assets/diagrams/26-sign-in-access.svg",
+    "environment": "paper-atlas",
+    "interaction": "Prototype access status",
+    "data": "synthetic / concept preview"
+  },
+  {
+    "page": "Legal",
+    "section": "reading",
+    "title": "Readable policy context",
+    "asset": "assets/diagrams/27-legal-reading.svg",
+    "environment": "clear-workspace",
+    "interaction": "Native contents navigation",
+    "data": "synthetic / concept preview"
+  }
+]

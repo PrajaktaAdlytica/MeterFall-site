@@ -1,0 +1,49 @@
+{
+  "status": "verified",
+  "checks": [
+    "SVGs parsed and diagrams raster rendered",
+    "All local HTML references resolve",
+    "Desktop 1280: no document overflow",
+    "Mobile 390: no document overflow",
+    "Dialog open and dismissal",
+    "All five products in expandable menu",
+    "Action Report filter returns two assets",
+    "Local intake displays honest completion",
+    "Motion step selects reconciliation",
+    "All exported normal text pairs >=4.5:1",
+    "Expanded SVGs parse",
+    "Expanded local links resolve; section IDs unique",
+    "Expanded document desktop 1280 and mobile 390: no horizontal overflow",
+    "Flip card click and keyboard reversal work",
+    "CTA saved state specimen displays local feedback",
+    "Expanded images load without errors"
+  ],
+  "counts": {
+    "logo_svg_variants": 20,
+    "logo_png_variants": 20,
+    "favicon_png_sizes": [
+      16,
+      24,
+      32,
+      48,
+      64,
+      128,
+      180,
+      192,
+      256,
+      512
+    ],
+    "backgrounds": 12,
+    "section_diagrams": 30,
+    "interactive_card_treatments": 6,
+    "editorial_images": 1,
+    "social_icons": 2
+  },
+  "limitations": [
+    "Brand document and assets; production site not built or deployed",
+    "Atlas interactions are specifications, not working interactions inside every downloadable SVG",
+    "Raster-derived logo curves preserve the source silhouette; 16px serif detail is limited",
+    "Social glyph downloads included; real company profile URLs not configured",
+    "Map regions and chart/table values are illustrative or synthetic"
+  ]
+}

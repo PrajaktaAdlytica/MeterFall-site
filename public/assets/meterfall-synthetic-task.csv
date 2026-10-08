@@ -1,0 +1,7 @@
+DEMO — SYNTHETIC DATA
+Task,Attempt,Type,Cost USD
+ticket-318,A1,Model,0.10
+ticket-318,A2,Tool,0.08
+ticket-318,A3,Model,0.06
+ticket-318,R1,Retry,0.10
+ticket-318,R2,Retry,0.08

@@ -1,0 +1,38 @@
+{
+  "cards": [
+    {
+      "name": "Sequential border",
+      "duration": "850ms",
+      "focus": "Same as hover"
+    },
+    {
+      "name": "Lift and shadow",
+      "duration": "300ms",
+      "translation": "-7px",
+      "shadow": "0 22px 40px -14px #2D23353D"
+    },
+    {
+      "name": "Flip for context",
+      "trigger": "Click / Enter / Space",
+      "motion": "500ms perspective reveal",
+      "state": "aria-expanded + hidden panels"
+    },
+    {
+      "name": "Surface wash",
+      "duration": "300ms",
+      "color": "Sage"
+    },
+    {
+      "name": "Image reveal",
+      "duration": "600ms",
+      "scale": 1.04
+    },
+    {
+      "name": "Folded corner",
+      "duration": "300ms",
+      "color": "Peach"
+    }
+  ],
+  "reduced_motion": "No transforms or flip animation; border appears immediately",
+  "social_profile_urls": null
+}

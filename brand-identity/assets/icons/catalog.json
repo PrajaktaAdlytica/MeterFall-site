@@ -1,0 +1,23 @@
+{
+  "grid": 24,
+  "stroke": 1.75,
+  "icons": [
+    "arrow",
+    "check",
+    "close",
+    "receipt",
+    "layers",
+    "branch",
+    "compare",
+    "review",
+    "budget",
+    "info",
+    "play",
+    "replay",
+    "lock",
+    "download",
+    "warning",
+    "grid"
+  ],
+  "socials": "Company social URLs not supplied; omit external social links rather than invent them."
+}

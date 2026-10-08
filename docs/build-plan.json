@@ -1,0 +1,72 @@
+{
+  "identity": "Cost, Quality, Context / approved Folio Monogram",
+  "requirements": {
+    "products": [
+      "Action Desk",
+      "Action Review",
+      "Action Proof",
+      "Action Signal",
+      "Action Report"
+    ],
+    "pages": [
+      "Home",
+      "Products",
+      "Five individual products",
+      "Platform",
+      "Problem",
+      "Solutions",
+      "Results",
+      "Pricing",
+      "Request demo",
+      "Trust",
+      "Company",
+      "Resources",
+      "Three resource articles",
+      "Contact",
+      "Sign in",
+      "Privacy",
+      "Terms",
+      "404"
+    ],
+    "proof": "Synthetic task ticket-318: five attempts including two retries; task $0.42; batch $1.80; unallocated $1.38. No invented customers or live integrations.",
+    "commercial_model": "$3,500 study and $1,800/month governed workflow are clearly labeled test price hypotheses"
+  },
+  "motion": [
+    {
+      "section": "Hero folio",
+      "trigger": "Enter",
+      "change": "Layers settle; evidence connectors draw",
+      "reverse": "One-time introduction",
+      "fallback": "Complete still composition"
+    },
+    {
+      "section": "Decision story",
+      "trigger": "Scroll / direct stage selection",
+      "change": "Task ledger becomes quality review then invoice allocation",
+      "reverse": "Deterministic state by progress",
+      "fallback": "Manual stage selector; no pin under 1000px or short screens"
+    },
+    {
+      "section": "Module visuals",
+      "trigger": "Selectors / slider / filter",
+      "change": "Actual synthetic fixture state changes",
+      "fallback": "Keyboard and touch controls"
+    },
+    {
+      "section": "Chapter reveals",
+      "trigger": "Viewport entry",
+      "change": "Short rise and fade of visual groups",
+      "reverse": "One-time",
+      "fallback": "Visible content; motion can be disabled"
+    }
+  ],
+  "sources": {
+    "guide": "User-supplied STARTUP_WEBSITE_MASTER_GUIDE.md",
+    "brand": "Approved local brand kit",
+    "technical": [
+      "https://gsap.com/docs/v3/GSAP/gsap.matchMedia()/",
+      "https://gsap.com/docs/v3/GSAP/gsap.context()/",
+      "https://github.com/darkroomengineering/lenis/blob/main/README.md"
+    ]
+  }
+}

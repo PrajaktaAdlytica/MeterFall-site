@@ -1,0 +1,182 @@
+[
+  {
+    "foreground": "Ink",
+    "background": "Paper",
+    "ratio": 14.36,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Ink",
+    "background": "Lilac",
+    "ratio": 12.56,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Ink",
+    "background": "Sage",
+    "ratio": 12.87,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Ink",
+    "background": "Peach",
+    "ratio": 12.41,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Ink",
+    "background": "Butter",
+    "ratio": 12.89,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Muted",
+    "background": "Paper",
+    "ratio": 6.01,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Muted",
+    "background": "Lilac",
+    "ratio": 5.25,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Muted",
+    "background": "Sage",
+    "ratio": 5.38,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Muted",
+    "background": "Peach",
+    "ratio": 5.19,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Muted",
+    "background": "Butter",
+    "ratio": 5.39,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Plum",
+    "background": "Paper",
+    "ratio": 7.42,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Plum",
+    "background": "Lilac",
+    "ratio": 6.49,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Plum",
+    "background": "Sage",
+    "ratio": 6.65,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Plum",
+    "background": "Peach",
+    "ratio": 6.41,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Plum",
+    "background": "Butter",
+    "ratio": 6.66,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Matched",
+    "background": "Paper",
+    "ratio": 6.83,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Matched",
+    "background": "Lilac",
+    "ratio": 5.98,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Matched",
+    "background": "Sage",
+    "ratio": 6.12,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Matched",
+    "background": "Peach",
+    "ratio": 5.91,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Matched",
+    "background": "Butter",
+    "ratio": 6.14,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Review",
+    "background": "Paper",
+    "ratio": 6.46,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Review",
+    "background": "Lilac",
+    "ratio": 5.65,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Review",
+    "background": "Sage",
+    "ratio": 5.79,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Review",
+    "background": "Peach",
+    "ratio": 5.58,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Review",
+    "background": "Butter",
+    "ratio": 5.8,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Failed",
+    "background": "Paper",
+    "ratio": 6.44,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Failed",
+    "background": "Lilac",
+    "ratio": 5.63,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Failed",
+    "background": "Sage",
+    "ratio": 5.77,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Failed",
+    "background": "Peach",
+    "ratio": 5.57,
+    "normal_text_pass": true
+  },
+  {
+    "foreground": "Failed",
+    "background": "Butter",
+    "ratio": 5.78,
+    "normal_text_pass": true
+  }
+]
