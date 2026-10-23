@@ -43,6 +43,7 @@ export function Home({ motion }: { motion: boolean }) {
         <div className="hero-contours" aria-hidden="true" />
         <div className="wrap hero-layout">
           <div className="hero-copy">
+            <p className="funding-announcement">MeterFall has secured venture capital funding. More details coming soon.</p>
             <Eyebrow>A clearer view of agent spend</Eyebrow>
             <h1>
               Every decision
@@ -1162,6 +1163,11 @@ export function Company() {
             A research-stage idea for making agent execution, quality and
             invoice context easier to review together.
           </p>
+          <address className="company-address">
+            29 Tran Quang Dieu Extended St., Ward 13, Dist. 10<br />
+            Ho Chi Minh City<br />
+            Vietnam
+          </address>
         </div>
         <img
           src={A + "editorial-folio.webp"}

@@ -4514,3 +4514,19 @@ textarea:focus {
 @media(max-width:600px){.page-hero:is(.platform-hero,.solutions-hero,.pricing-hero,.resources-hero){padding:52px 0 60px;min-height:0}.page-hero:is(.platform-hero,.solutions-hero,.pricing-hero) h1{font-size:clamp(53px,11vw,69px)!important}.page-hero.resources-hero h1{font-size:clamp(49px,10vw,66px)!important}.hero-scene{min-height:0;border-radius:20px}.scene-index{font-size:8px}.platform-scene,.solutions-scene,.pricing-scene,.resources-scene{padding:18px}.platform-scene-grid{grid-template-columns:minmax(0,1fr) 23px minmax(0,1.13fr);gap:3px;margin-top:27px}.platform-scene-inputs>div{grid-template-columns:14px 17px 1fr;padding:6px;min-height:46px;column-gap:3px}.platform-scene-inputs strong{font-size:10px}.platform-scene-inputs .icon{width:16px;height:16px}.platform-scene-inputs>div>span{font-size:8px}.platform-scene-join b{width:23px;height:23px;left:15%}.platform-scene-record{padding:12px}.platform-scene-record>img{width:27px;height:27px;margin-bottom:7px}.platform-scene-record>strong{font-size:27px;margin:4px 0 13px}.platform-scene-record>span,.record-line{font-size:8px}.platform-scene-bottom{margin-top:17px}.platform-scene-bottom>span{font-size:8px}.platform-scene-bottom button{width:29px;height:29px}.solutions-scene-views{margin-top:28px;gap:7px}.solutions-view{padding:12px;min-height:190px}.solutions-view strong{font-size:15px}.solutions-view .icon{width:23px;height:23px}.solutions-view>span:last-child{font-size:9px}.solutions-join{padding:14px}.solutions-join b{font-size:9px}.pricing-scene-steps{grid-template-columns:1fr 22px 1fr;gap:4px}.pricing-step{padding:12px;min-height:245px}.pricing-step strong{font-size:21px}.pricing-step p{font-size:9px}.pricing-connector{font-size:7px}.pricing-scene-footer,.resources-scene-footer{font-size:7px}.resources-lead{margin-top:24px}.resources-spine-row{min-height:83px;padding:12px 0}.resources-spine-row strong{font-size:19px}}
 @media(prefers-reduced-motion:reduce){.solutions-view,.platform-scene-bottom button,.resources-spine-row{transition:none}}
 .solutions-scene-views:after{display:none}
+.company-address {
+  margin-top: 1.5rem;
+  font-style: normal;
+  font-size: .875rem;
+  line-height: 1.7;
+}
+.funding-announcement {
+  margin: 0 0 1.5rem;
+  padding: .85rem 1rem;
+  border: 1px solid #d7cce0;
+  border-radius: 12px;
+  background: #eee8f4;
+  color: #2d2335;
+  font-size: .875rem;
+  line-height: 1.5;
+}

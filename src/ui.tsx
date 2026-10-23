@@ -325,6 +325,11 @@ export function Footer() {
             <Link to="/trust">Trust & boundaries</Link>
             <Link to="/contact">Contact</Link>
             <Link to="/request-demo">Request a review</Link>
+            <address className="company-address">
+              29 Tran Quang Dieu Extended St., Ward 13, Dist. 10<br />
+              Ho Chi Minh City<br />
+              Vietnam
+            </address>
           </div>
           <div>
             <span className="footer-label">Find MeterFall</span>
