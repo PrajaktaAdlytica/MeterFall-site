@@ -37,14 +37,15 @@ function App() {
     return () => q.removeEventListener("change", changed);
   }, []);
   useEffect(() => {
-    let title = meta[location.pathname]?.[0] ?? "MeterFall";
+    const pathname = location.pathname.replace(/\/+$/, "") || "/";
+    let title = meta[pathname]?.[0] ?? "MeterFall";
     let description =
-      meta[location.pathname]?.[1] ?? "Explore MeterFall's cost and quality review workspace.";
+      meta[pathname]?.[1] ?? "Explore MeterFall's cost and quality review workspace.";
     const product = modules.find(
-      (m) => location.pathname === "/products/" + m.slug,
+      (m) => pathname === "/products/" + m.slug,
     );
     const article = articles.find(
-      (a) => location.pathname === "/resources/" + a.slug,
+      (a) => pathname === "/resources/" + a.slug,
     );
     if (product) {
       title = product.name;
@@ -54,8 +55,8 @@ function App() {
       title = article.title;
       description = article.summary;
     }
-    if (location.pathname.startsWith("/legal/"))
-      title = location.pathname.endsWith("privacy")
+    if (pathname.startsWith("/legal/"))
+      title = pathname.endsWith("privacy")
         ? "Privacy notice"
         : "Preview terms";
     if (previousRoute.current !== location.pathname) {
