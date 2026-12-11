@@ -1,0 +1,77 @@
+.startup-team {
+  color: var(--team-ink);
+  background: var(--team-bg);
+  border-block-start: 1px solid var(--team-line);
+  padding-block: clamp(44px, 9vw, 116px);
+}
+.startup-team-inner {width: min(1180px, calc(100% - clamp(36px, 10vw, 128px))); margin-inline: auto}
+.startup-team-head {margin-block-end: clamp(24px, 5vw, 54px)}
+.startup-team-head h1, .startup-team-head h2 {
+  font: 400 clamp(37px, 5.8vw, 80px)/1.01 var(--team-display);
+  letter-spacing: -.04em;
+  text-wrap: balance;
+  margin: 0 0 13px;
+}
+.startup-team-place {color: var(--team-accent); font-size: .86rem; font-weight: 650; margin: 0 0 12px}
+.startup-team-lead {max-width: 48ch; margin: 0}
+.startup-team-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--team-columns), minmax(0, 1fr));
+  gap: clamp(14px, 2.4vw, 32px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.startup-team-grid > li {min-width: 0; scroll-margin-top: 115px}
+.startup-team-photo {
+  display: block;
+  overflow: hidden;
+  background: var(--team-line);
+  aspect-ratio: var(--team-photo);
+}
+.startup-team-photo img {display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 35%}
+.startup-team-card {
+  color: inherit;
+  display: block;
+  height: 100%;
+  border: 1px solid var(--team-line);
+  background: var(--team-card);
+  text-decoration: none;
+  transition: background-color 200ms, border-color 200ms, box-shadow 200ms;
+}
+.startup-team-card img {transition: transform 240ms ease}
+.startup-team-card:is(:focus-visible,:hover) {background: var(--team-highlight); border-color: var(--team-accent)}
+.startup-team-card:focus-visible {outline: 2px solid var(--team-accent); outline-offset: 4px}
+.startup-team-grid > li:target .startup-team-card {border-color: var(--team-accent)}
+.startup-team-copy {display: block; padding: clamp(14px, 2vw, 27px); position: relative}
+.startup-team-copy h2, .startup-team-copy strong {
+  font: 400 clamp(24px, 3vw, 40px)/1.1 var(--team-display);
+  display: block;
+  margin: 0 0 9px;
+  letter-spacing: -.02em;
+}
+.startup-team-role {margin: 0; font-size: .87rem; font-weight: 650}
+.startup-team-bio {margin: 12px 0 0; max-width: 44ch}
+.startup-team-card[href] .startup-team-copy {padding-inline-end: 38px}
+.startup-team-arrow {position: absolute; inset: auto 12px 13px auto; transition: transform 200ms; color: var(--team-accent)}
+.startup-team-card:is(:hover,:focus-visible) .startup-team-arrow {transform: translate(2px,-2px)}
+.startup-team-note {margin: 19px 0 0; font-size: .82rem}
+.startup-team-link {color: var(--team-accent); display: inline-block; margin-top: 18px; text-underline-offset: 4px}
+@media (max-width: 620px) {.startup-team-grid {grid-template-columns: minmax(0, 1fr)}}
+@media (prefers-reduced-motion: reduce) {
+  .startup-team-card, .startup-team-card img, .startup-team-arrow {transition: none}
+  .startup-team-card:is(:hover,:focus-visible) :is(img,.startup-team-arrow) {transform: none}
+}
+
+.startup-team {
+  --team-ink: var(--ink); --team-bg: var(--lilac); --team-line: var(--line);
+  --team-accent: var(--plum); --team-card: var(--paper); --team-highlight: var(--peach);
+  --team-display: Instrument, Georgia, serif; --team-columns: 2; --team-photo: 4 / 4.1;
+}
+.startup-team-inner {max-width: 980px}
+.startup-team-card:is(:hover,:focus-visible) {box-shadow: var(--shadow)}
+.startup-team-card {border-radius: 16px; overflow: hidden}
+@media(min-width: 621px){.startup-team-grid > li:nth-child(2) {margin-top: clamp(16px, 3vw, 50px)}}
+@media (prefers-reduced-motion: reduce) {
+  .startup-team-card:is(:hover,:focus-visible) img {transform: none}
+}

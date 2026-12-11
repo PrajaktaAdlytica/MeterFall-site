@@ -1,3 +1,4 @@
+import { StartupTeam } from "./StartupTeam";
 import { useState, useRef, useLayoutEffect, type FormEvent } from "react";
 import { Link, useParams } from "react-router-dom";
 import { gsap } from "gsap";
@@ -426,6 +427,7 @@ export function Home({ motion }: { motion: boolean }) {
           <FAQ items={commonFAQ} />
         </div>
       </section>
+      <StartupTeam />
       <FinalCTA />
     </>
   );
@@ -1249,6 +1251,7 @@ export function Company() {
           </div>
         </div>
       </section>
+      <StartupTeam />
       <FinalCTA />
     </>
   );

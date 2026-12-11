@@ -321,6 +321,7 @@ export function Footer() {
           <div>
             <span className="footer-label">Company</span>
             <Link to="/company">Our approach</Link>
+            <Link to="/team">Team</Link>
             <Link to="/resources">Resources</Link>
             <Link to="/trust">Trust & boundaries</Link>
             <Link to="/contact">Contact</Link>

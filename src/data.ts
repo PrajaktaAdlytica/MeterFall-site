@@ -203,6 +203,7 @@ export const meta: Record<string, [string, string]> = {
     "Reconcile two agent workflows",
     "Prepare a useful conversation about your workflow.",
   ],
+  "/team": ["Team", "Meet the illustrative MeterFall team."],
   "/company": [
     "A more accountable decision",
     "MeterFall’s principles and product direction.",

@@ -1,3 +1,4 @@
+import { StartupTeam } from "./StartupTeam";
 import React, { useEffect, useState, useRef } from "react";
 import { createRoot } from "react-dom/client";
 import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
@@ -89,6 +90,7 @@ function App() {
           <Route path="/request-demo" element={<Intake />} />
           <Route path="/contact" element={<Intake contact />} />
           <Route path="/company" element={<Company />} />
+          <Route path="/team" element={<StartupTeam full />} />
           <Route path="/trust" element={<Trust />} />
           <Route path="/resources" element={<Resources />} />
           <Route path="/resources/:slug" element={<Article />} />
